@@ -1,4 +1,4 @@
-Posts and Pages are both held in the `posts` table. They are differentiated by their `type` and are otherwise the same.
+Posts and Pages are both held in the `posts` table. They are differentiated by their `type` and are otherwise the same. The creation and editing of them through different views and interfaces is handled by the routing and view layer. A `PostsRepository` exists purely to query them and is not used for persistence.
 
 ### Attaching Terms
 
